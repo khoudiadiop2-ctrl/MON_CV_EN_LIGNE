@@ -1,0 +1,324 @@
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV Interactif _ Khoudia Diop</title>
+ 
+    <!-- Polices -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Icônes -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ============ SIDEBAR ============ -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top">
+        <div class="avatar-wrap">
+          <img src="./images/photo_profil.jpeg" alt="Photo de Khoudia Diop" class="avatar" />
+        </div>
+        <h1 class="sidebar-name">Khoudia Diop</h1>
+        <p class="sidebar-role">Étudiante en Informatique </p>
+      </div>
+ 
+      <div class="sidebar-block">
+        <h2 class="sidebar-heading"><i class="fa-solid fa-address-card"></i> Coordonnées</h2>
+        <ul class="contact-list">
+          <li><i class="fa-solid fa-location-dot"></i><span>Yeumbeul, Dakar</span></li>
+          <li><i class="fa-solid fa-phone"></i><span>+221 77 124 80 04</span></li>
+          <li><i class="fa-solid fa-envelope"></i><span>11diopkhoudia@gmail.com</span></li>
+        </ul>
+      </div>
+ 
+      
+ 
+      <div class="sidebar-block">
+        <h2 class="sidebar-heading"><i class="fa-solid fa-code"></i> Compétences</h2>
+        <ul class="skill-list">
+          <li>
+            <div class="lang-row"><span>HTML5 / CSS3</span><span>90%</span></div>
+            <div class="bar"><span class="bar-fill" data-level="90"></span></div>
+          </li>
+          <li>
+            <div class="lang-row"><span>JavaScript</span><span>75%</span></div>
+            <div class="bar"><span class="bar-fill" data-level="75"></span></div>
+          </li>
+          <li>
+            <div class="lang-row"><span>SQL (MySQL)</span><span>70%</span></div>
+            <div class="bar"><span class="bar-fill" data-level="70"></span></div>
+          </li>
+          <li>
+            <div class="lang-row"><span>Réseaux (Packet Tracer)</span><span>65%</span></div>
+            <div class="bar"><span class="bar-fill" data-level="65"></span></div>
+          </li>
+        </ul>
+      </div>
+ 
+      
+    </aside>
+ 
+    <!-- Bouton menu mobile -->
+    <div class="hamburger" id="hamburger" aria-label="Ouvrir le menu" role="button" tabindex="0">
+      <span></span><span></span><span></span>
+    </div>
+ 
+    <!-- Bouton thème -->
+    <button id="theme-toggle" class="theme-btn" aria-label="Basculer le mode sombre">
+      <i class="fa-solid fa-moon"></i>
+    </button>
+ 
+    <!-- CONTENU PRINCIPAL  -->
+    <div class="content-wrap">
+      <nav class="topnav" id="topnav">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">Présentation</a></li>
+          <li><a href="#formation">Formation</a></li>
+          <li><a href="#skills">Compétences</a></li>
+          <li><a href="#experiences">Expériences</a></li>
+          <li><a href="#projects">Projets</a></li>
+          <li><a href="#languages">Langues &amp; Intérêts</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+ 
+      <main>
+        <section id="about" class="fade-section">
+         
+          <h2>Présentation</h2>
+          <p>
+            Passionnée par les technologies du numérique, le développement d'applications
+            et l'administration des réseaux, je suis étudiante en Licence 2 Informatique
+            à l'Université Iba Der Thiam de Thiès. Rigoureuse et investie, j'aime configurer
+            des réseaux, concevoir des interfaces web dynamiques et centrées sur l'expérience
+            utilisateur.
+          </p>
+        </section>
+ 
+        <section id="formation" class="fade-section">
+         
+          <h2>Formation</h2>
+          <ul class="timeline">
+            <li>
+              <span class="timeline-date">2025 — Présent</span>
+              <strong>Licence 2 en Informatique</strong>
+              <p>Université Iba Der Thiam de Thiès</p>
+            </li>
+            <li>
+              <span class="timeline-date">2024 — 2025</span>
+              <strong>Licence 1 en Informatique</strong>
+              <p>Université Iba Der Thiam de Thiès</p>
+            </li>
+            <li>
+              <span class="timeline-date">2024</span>
+              <strong>Baccalauréat Scientifique (S2)</strong>
+              <p>Lycée El Hadj Ibrahima Diop, Yeumbeul</p>
+            </li>
+            <li>
+              <span class="timeline-date">2021</span>
+              <strong>BFEM</strong>
+              <p>Collège Cem Momar Marème Diop</p>
+            </li>
+          </ul>
+        </section>
+ 
+        <section id="skills" class="fade-section">
+         
+          <h2>Compétences Techniques</h2>
+          <div class="competence-grid">
+            <div class="competence-category">
+              <h3><i class="fa-solid fa-laptop-code"></i> Développement Web</h3>
+              <ul>
+                <li><strong>Langages :</strong> HTML5, CSS3, JavaScript</li>
+                <li><strong>Bases de données :</strong> SQL (MySQL)</li>
+                <li><strong>Outils :</strong> GitHub, Netlify</li>
+              </ul>
+            </div>
+            <div class="competence-category">
+              <h3><i class="fa-solid fa-network-wired"></i> Réseaux &amp; Infrastructure</h3>
+              <ul>
+                <li><strong>Simulation :</strong> Configuration de topologies sous Cisco Packet Tracer</li>
+                <li><strong>Concepts :</strong> Bases du routage et de la commutation (Switching &amp; Routing)</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+ 
+        <section id="experiences" class="fade-section">
+          
+          <h2>Expériences Professionnelles</h2>
+ 
+          <article class="experience-item">
+            <h3>Entrepreneure — Gérante de boutique en ligne</h3>
+            <p class="date">Depuis Décembre 2024 · Activité indépendante</p>
+            <p>
+              Gestion complète du cycle de vente, de la gestion des stocks à la
+              coordination des livraisons partout au Sénégal.
+            </p>
+            <ul>
+              <li>
+                <strong>Stratégie de vente &amp; communication digitale :</strong>
+                création et publication de contenus visuels pour animer les réseaux
+                sociaux et attirer une clientèle cible.
+              </li>
+              <li>
+                <strong>Relation client &amp; administration :</strong>
+                gestion des commandes, suivi des paiements et service client
+                personnalisé pour assurer la fidélisation.
+              </li>
+              <li>
+                <strong>Gestion numérique :</strong>
+                planification et création de publications visuelles sur les réseaux sociaux.
+              </li>
+            </ul>
+          </article>
+ 
+          <article class="experience-item">
+            <h3>Développement d'un Portfolio Dynamique — Projet universitaire</h3>
+            <p class="date">Mai 2026 — Juin 2026</p>
+            <p>
+              Conception et intégration complète d'un CV en ligne interactif pour
+              valider l'unité d'enseignement de Développement Web.
+            </p>
+            <ul>
+              <li>
+                <strong>Structure :</strong> utilisation d'un code HTML5 sémantique
+                et mise en page responsive avec CSS.
+              </li>
+              <li>
+                <strong>Interactivité :</strong> implémentation en JavaScript d'un mode
+                sombre persistant, d'animations au défilement et de validations de formulaire.
+              </li>
+            </ul>
+          </article>
+        </section>
+ 
+        <section id="projects" class="fade-section">
+         
+          <h2>Projets réalisés</h2>
+          <div class="project-grid">
+            <article class="project-item">
+              <i class="fa-solid fa-book"></i>
+              <h3>Gestion de Bibliothèque en C</h3>
+              <p>
+                Application console pour gérer le stock de livres, les emprunts et
+                les adhérents à l'aide de structures de données dynamiques (listes chaînées).
+              </p>
+            </article>
+            <article class="project-item">
+              <i class="fa-solid fa-file-medical"></i>
+              <h3>Système de Dossiers Médicaux</h3>
+              <p>
+                Modélisation et développement d'un outil de suivi pour la gestion des
+                fiches patients et la planification des rendez-vous médicaux.
+              </p>
+            </article>
+          </div>
+        </section>
+ 
+        <section id="languages" class="fade-section">
+          
+          <h2>Langues &amp; Centres d'intérêt</h2>
+          <div class="two-columns">
+            <div class="col">
+              <h3>Langues</h3>
+              <ul>
+                <li>Français (Courant)</li>
+                <li>Wolof (Maternelle)</li>
+                <li>Anglais (Intermédiaire)</li>
+              </ul>
+            </div>
+            <div class="col">
+              <h3>Centres d'intérêt</h3>
+              <ul>
+                <li>Programmation et nouvelles technologies</li>
+                <li>Lecture</li>
+                <li>Bénévolat et vie associative</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+ 
+        <section id="contact" class="fade-section">
+         
+          <h2>Contact</h2>
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Votre nom</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Votre email</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" required></textarea>
+            </div>
+            <button type="submit">Envoyer le message</button>
+            <p id="form-error" class="error-msg" role="alert"></p>
+            <p id="form-success" class="success-msg" role="status">
+              Message envoyé avec succès !
+            </p>
+          </form>
+        </section>
+      </main>
+ 
+      <footer>
+        <p>&copy; 2026 Khoudia Diop — Tous droits réservés.</p>
+        <div class="footer-links">
+          <div class="social-links">
+            <a href="https://khoudiadiop2-ctrl.github.io/MonCV/" target="_blank" rel="noopener">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/khoudia-diop-5b6a0840a/" target="_blank" rel="noopener">
+              <i class="fa-brands fa-linkedin"></i> LinkedIn
+            </a>
+          </div>
+          <div class="legal-mentions">
+            <a href="#" id="lien_mentions">Mentions légales</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+ 
+    <button id="back-to-top" class="top-btn" aria-label="Retour en haut">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+ 
+    <!-- Boîte de dialogue des Mentions Légales -->
+    <dialog id="cadre-mentions">
+      <h2>Mentions Légales</h2>
+      <p>
+        <strong>1. Éditeur du site :</strong><br />
+        Ce portfolio est réalisé par Khoudia Diop, étudiante en Informatique au sein
+        de l'UFR SET de l'Université Iba Der Thiam de Thiès.
+      </p>
+      <p>
+        <strong>2. Hébergement :</strong><br />
+        Ce site internet interactif est propulsé et hébergé publiquement par la
+        plateforme GitHub Pages.
+      </p>
+      <p>
+        <strong>3. Droits d'auteur :</strong><br />
+        Le code source et les contenus textuels de ce document restent la propriété
+        de son auteur.
+      </p>
+      <div class="zone-bouton">
+        <button id="bouton-fermer-mentions">Fermer</button>
+      </div>
+    </dialog>
+ 
+    <script src="js/script.js"></script>
+  </body>
+</html>
+ 
